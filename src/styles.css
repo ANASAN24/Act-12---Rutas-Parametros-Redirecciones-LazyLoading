@@ -1,1 +1,32 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, sans-serif;
+  margin: 25px;
+  background-color: #f5f6fa;
+  color: #222;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+a {
+  color: #2457a7;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.activo {
+  font-weight: bold;
+  color: #c0392b;
+}
+
+h1, h2 {
+  color: #243b64;
+}

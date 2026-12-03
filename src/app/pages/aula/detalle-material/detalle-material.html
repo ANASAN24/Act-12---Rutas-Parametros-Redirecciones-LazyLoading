@@ -1,1 +1,15 @@
-<p>detalle-material works!</p>
+<h2>Detalle del material</h2>
+
+<p>Identificador inicial: {{ id }}</p>
+<p>Identificador actual: {{ id$ | async }}</p>
+<p>Origen: {{ origen$ | async }}</p>
+
+<h3>Otros materiales</h3>
+
+<a [routerLink]="['/aula/materiales', 1]">Material 1</a> |
+<a [routerLink]="['/aula/materiales', 7]">Material 7</a> |
+<a [routerLink]="['/aula/materiales', 12]">Material 12</a>
+
+<hr>
+
+<a routerLink="/aula/materiales">Volver a materiales</a>
